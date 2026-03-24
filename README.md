@@ -52,7 +52,7 @@ The simulation was conducted over 500 independent iterations, each consisting of
 
 | Metric | Adaptive Strategy | Constant Strategy |
 | :--- | :--- | :--- |
-| **Final Average Bankroll** | **~165** | ~141. |
+| **Final Average Bankroll** | **~165** | ~141 |
 | **Final Median** | **~145** | ~139 |
 | **Signal Precision** | **~39%** | N/A |
 | **Win Rate** | ~74% | **~79%** |
